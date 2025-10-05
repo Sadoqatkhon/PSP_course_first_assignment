@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\PMPHF013_EUW4EE.cs\PMPHF013_EUW4EE.cs\bin\Debug\PMPHF013_EUW4EE.cs.exe.config
+C:\Users\User\source\repos\PMPHF013_EUW4EE.cs\PMPHF013_EUW4EE.cs\bin\Debug\PMPHF013_EUW4EE.cs.exe
+C:\Users\User\source\repos\PMPHF013_EUW4EE.cs\PMPHF013_EUW4EE.cs\bin\Debug\PMPHF013_EUW4EE.cs.pdb
+C:\Users\User\source\repos\PMPHF013_EUW4EE.cs\PMPHF013_EUW4EE.cs\obj\Debug\PMPHF013_EUW4EE.cs.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\PMPHF013_EUW4EE.cs\PMPHF013_EUW4EE.cs\obj\Debug\PMPHF013_EUW4EE.cs.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PMPHF013_EUW4EE.cs\PMPHF013_EUW4EE.cs\obj\Debug\PMPHF013_EUW4EE.cs.exe
+C:\Users\User\source\repos\PMPHF013_EUW4EE.cs\PMPHF013_EUW4EE.cs\obj\Debug\PMPHF013_EUW4EE.cs.pdb
